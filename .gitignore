@@ -1,0 +1,36 @@
+# Binary
+pi-esp
+
+# Secrets / local env
+.env
+.env.*
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Agent local settings
+.claude/
+.pi/
+AGENTS.md
+
+# Beads issue tracking (local db)
+.beads/
+.dolt/
+*.db
+.beads-credential-key
